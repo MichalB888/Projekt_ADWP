@@ -31,7 +31,17 @@ Trzymajcie pliki po przetworzeniu w `data/processed/` i nie nadpisujcie danych
 
 ## Uruchomienie
 
-Wymagany jest Python 3.10 lub nowszy. W PowerShell, w katalogu repozytorium:
+Wymagany jest Python 3.10 lub nowszy. Polecenia uruchom w katalogu `Projekt_ADWP`.
+
+Na macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+W Windows PowerShell:
 
 ```powershell
 py -m venv .venv
@@ -39,8 +49,8 @@ py -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-W VS Code wybierzcie interpreter z `.venv` i otwórzcie
-`notebooks/analiza_studentow.ipynb`. Cała analiza jest w tym jednym notatniku,
+W VS Code otwórzcie `notebooks/analiza_studentow.ipynb`, wybierzcie kernel
+Python ze środowiska `.venv` i kliknijcie **Run All**. Cała analiza jest w tym jednym notatniku,
 z opisami i wynikami. Nie dodawajcie obok osobnych mini-skryptów.
 
 ## Plan analizy
